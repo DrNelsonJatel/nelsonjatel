@@ -16,5 +16,9 @@
       ]
     }
   ],
+  "redirects": [
+    { "source": "/water", "destination": "https://water.nelsonjatel.com/", "permanent": true },
+    { "source": "/water/:path*", "destination": "https://water.nelsonjatel.com/:path*", "permanent": true }
+  ],
   "crons": [{ "path": "/api/keepalive", "schedule": "0 15 * * *" }]
 }
